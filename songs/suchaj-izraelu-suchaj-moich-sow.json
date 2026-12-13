@@ -1,0 +1,24 @@
+{
+  "title": "Słuchaj, Izraelu, słuchaj moich słów",
+  "author": "Muzyka: ks. Pierangelo Sequeri",
+  "tonacja": "d-moll (e-moll)",
+  "updatedAt": "2026-12-13T11:20:03.8951999Z",
+  "tags": [
+    "Adwent",
+    "Liturgiczne"
+  ],
+  "sections": [
+    {
+      "type": "Verse",
+      "text": "Słuchaj, Izraelu, słuchaj moich słów,\nSłuchaj, Izraelu, co zamierza Bóg.\nZ Maryi Dziewicy narodzi się Syn,\nZbawca świata, Odkupiciel,\nJezus Chrystus Król."
+    },
+    {
+      "type": "Verse",
+      "text": "Słuchaj Izraelu, słuchaj moich słów\nZ niewoli egipskiej prowadzi cię Bóg\nW ten nieznany jeszcze, choć szczęśliwy kraj\nW swoim prawie, w swoim trudzie\nIzraelu trwaj."
+    },
+    {
+      "type": "Verse",
+      "text": "Nad brzegi Jordanu przybył wielki lud\nPrzyjąć chrzest proroka, słuchać Jego słów\nJam niegodny sługa, po mnie przyjdzie On\nZbawca świata, Odkupiciel,\nJezus Chrystus Król."
+    }
+  ]
+}
