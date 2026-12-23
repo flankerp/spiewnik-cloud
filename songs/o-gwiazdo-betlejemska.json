@@ -1,0 +1,35 @@
+{
+  "title": "O gwiazdo betlejemska",
+  "author": null,
+  "tonacja": "D-Dur",
+  "updatedAt": "2026-12-23T18:32:36.5603471Z",
+  "tags": [
+    "Boże narodzenie"
+  ],
+  "sections": [
+    {
+      "type": "Verse",
+      "text": "O gwiazdo betlejemska,\nZaświeć na niebie mym,\nTak szukam Cię wśród nocy,\nTęsknie za światłem twym."
+    },
+    {
+      "type": "Refrain",
+      "text": "Zaprowadź do stajenki,\nLeży tam Boży Syn,\nBóg - Człowiek z Panny Świętej,\nDany na odkup win. x2"
+    },
+    {
+      "type": "Verse",
+      "text": "O, nie masz go już w szopce,\nNie masz go w żłóbku tam,\nWiedz gdzie pójdziemy Chryste?\nGdzie się ukryłeś nam?"
+    },
+    {
+      "type": "Refrain",
+      "text": "Pójdziemy przed ołtarze,\nWzniecić miłości żar,\nI hołd Ci niski oddać,\nTo jest nasz wszystek dar. x2"
+    },
+    {
+      "type": "Verse",
+      "text": "Ja nie wiem o mój Panie,\nKtóryś miał w żłobie tron,\nCzy dusza moja biedna,\nMilsza Ci jest niż on."
+    },
+    {
+      "type": "Refrain",
+      "text": "Ulituj się nade mną\nBłagać Cię kornie śmiem,\nGdyś stajnią nie pogardził\nNie gardź i sercem mym. x2"
+    }
+  ]
+}
