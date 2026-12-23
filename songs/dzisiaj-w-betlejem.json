@@ -2,14 +2,14 @@
   "title": "Dzisiaj w Betlejem",
   "author": null,
   "tonacja": null,
-  "updatedAt": "2026-12-23T18:37:48.3796558Z",
+  "updatedAt": "2026-12-23T18:44:35.7406485Z",
   "tags": [
     "Boże narodzenie"
   ],
   "sections": [
     {
       "type": "Verse",
-      "text": "Dzisiaj w Betlejem, dzisiaj w Betlejem wesoła nowina\nŻe Panna czysta, że Panna czysta porodziła Syna"
+      "text": "Dzisiaj w Betlejem, dzisiaj w Betlejem \r\nwesoła nowina\nŻe Panna czysta, że Panna czysta \r\nporodziła Syna"
     },
     {
       "type": "Refrain",
@@ -17,7 +17,7 @@
     },
     {
       "type": "Verse",
-      "text": "Maryja Panna, Maryja Panna Dzieciątko piastuje\nI Józef Święty, i Józef Święty ono pielęgnuje"
+      "text": "Maryja Panna, Maryja Panna \r\nDzieciątko piastuje\nI Józef Święty, i Józef Święty \r\nono pielęgnuje"
     },
     {
       "type": "Refrain",
@@ -25,7 +25,7 @@
     },
     {
       "type": "Verse",
-      "text": "Choć w stajeneczce,\nchoć w stajeneczce Panna syna rodzi\nPrzecież On wkrótce,\nprzecież On wkrótce ludzi oswobodzi"
+      "text": "Choć w stajeneczce, choć w stajeneczce \r\nPanna syna rodzi\nPrzecież On wkrótce,\nprzecież On wkrótce ludzi oswobodzi"
     },
     {
       "type": "Refrain",
