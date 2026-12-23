@@ -1,0 +1,43 @@
+{
+  "title": "Gdy się Chrystus rodzi",
+  "author": null,
+  "tonacja": null,
+  "updatedAt": "2026-12-23T18:35:22.9505016Z",
+  "tags": [
+    "Boże narodzenie"
+  ],
+  "sections": [
+    {
+      "type": "Verse",
+      "text": "Gdy się Chrystus rodzi\nI na świat przychodzi\nCiemna noc w jasności\nPromienistej brodzi"
+    },
+    {
+      "type": "Refrain",
+      "text": "/Aniołowie się radują,\nPod niebiosy wyśpiewują:\nGloria, gloria, gloria\nIn excelsis Deo! /2x"
+    },
+    {
+      "type": "Verse",
+      "text": "Mówią do pasterzy\nKtórzy trzód swych strzegli\nAby do Betlejem,\nCzym prędzej pobiegli."
+    },
+    {
+      "type": "Refrain",
+      "text": "/Bo się narodził Zbawiciel,\nWszego świata Odkupiciel,\nGloria./2x"
+    },
+    {
+      "type": "Verse",
+      "text": "O niebieskie Duchy\nI posłowie nieba,\nPowiedzcie wyraźnie\nCo nam czynić trzeba,"
+    },
+    {
+      "type": "Refrain",
+      "text": "/Bo my nic nie rozumiemy\nLedwo od strachu żyjemy\nGloria./2x"
+    },
+    {
+      "type": "Verse",
+      "text": "Idźcie do Betlejem,\nGdzie Dziecię zrodzone\nW pieluszki powite,\nW żłobie położone,"
+    },
+    {
+      "type": "Refrain",
+      "text": "/Oddajcie Mu pokłon Boski,\nOn osłodzi wasze troski.\nGloria./2x"
+    }
+  ]
+}
