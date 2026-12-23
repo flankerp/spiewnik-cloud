@@ -1,0 +1,35 @@
+{
+  "title": "Dzisiaj w Betlejem",
+  "author": null,
+  "tonacja": null,
+  "updatedAt": "2026-12-23T18:37:48.3796558Z",
+  "tags": [
+    "Boże narodzenie"
+  ],
+  "sections": [
+    {
+      "type": "Verse",
+      "text": "Dzisiaj w Betlejem, dzisiaj w Betlejem wesoła nowina\nŻe Panna czysta, że Panna czysta porodziła Syna"
+    },
+    {
+      "type": "Refrain",
+      "text": "/Chrystus się rodzi, nas oswobodzi\nAnieli grają, króle witają\nPasterze śpiewają, bydlęta klękają\nCuda, cuda ogłaszają./2x"
+    },
+    {
+      "type": "Verse",
+      "text": "Maryja Panna, Maryja Panna Dzieciątko piastuje\nI Józef Święty, i Józef Święty ono pielęgnuje"
+    },
+    {
+      "type": "Refrain",
+      "text": "/Chrystus się rodzi, nas oswobodzi\nAnieli grają, króle witają\nPasterze śpiewają, bydlęta klękają\nCuda, cuda ogłaszają/2x"
+    },
+    {
+      "type": "Verse",
+      "text": "Choć w stajeneczce,\nchoć w stajeneczce Panna syna rodzi\nPrzecież On wkrótce,\nprzecież On wkrótce ludzi oswobodzi"
+    },
+    {
+      "type": "Refrain",
+      "text": "/Chrystus się rodzi, nas oswobodzi\nAnieli grają, króle witają\nPasterze śpiewają, bydlęta klękają\nCuda, cuda ogłaszają/2x"
+    }
+  ]
+}
