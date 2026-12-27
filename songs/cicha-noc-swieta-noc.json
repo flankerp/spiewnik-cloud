@@ -1,0 +1,27 @@
+{
+  "title": "Cicha noc, święta noc",
+  "author": null,
+  "tonacja": "G-Dur",
+  "updatedAt": "2026-12-27T11:30:33.7317936Z",
+  "tags": [
+    "Boże narodzenie"
+  ],
+  "sections": [
+    {
+      "type": "Verse",
+      "text": "Cicha noc, święta noc\nPokój niesie ludziom wszem,\nA u żłóbka Matka święta\nCzuwa sama, uśmiechnięta,\nNad Dzieciątka snem,\nNad Dzieciątka snem."
+    },
+    {
+      "type": "Verse",
+      "text": "Cicha noc, święta noc\nPastuszkowie od swych trzód\nBiegną wielce zadziwieni,\nZa anielskim głosem pieni,\nGdzie się spełnił cud,\nGdzie się spełnił cud."
+    },
+    {
+      "type": "Verse",
+      "text": "Cicha noc, święta noc...\nNarodzony Boży Syn,\nPan wielkiego majestatu,\nNiesie dziś całemu światu\nOdkupienie win,\nOdkupienie win."
+    },
+    {
+      "type": "Verse",
+      "text": "Cicha noc, święta noc\nJaki w tobie dzisiaj cud\nW Betlejem Dziecina święta\nWznosi w górę swe rączęta,\nBłogosławi lud,\nBłogosławi lud."
+    }
+  ]
+}
