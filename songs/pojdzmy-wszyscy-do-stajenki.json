@@ -1,0 +1,27 @@
+{
+  "title": "Pójdźmy wszyscy do stajenki",
+  "author": null,
+  "tonacja": "C-Dur",
+  "updatedAt": "2026-12-27T11:28:49.7904282Z",
+  "tags": [
+    "Boże narodzenie"
+  ],
+  "sections": [
+    {
+      "type": "Verse",
+      "text": "Pójdźmy wszyscy do stajenki, do Jezusa i Panienki\nPowitajmy Maleńkiego i Maryję Matkę Jego"
+    },
+    {
+      "type": "Verse",
+      "text": "Witaj, Jezu ukochany, od Patryjarchów czekany\nOd Proroków ogłoszony, od narodów upragniony"
+    },
+    {
+      "type": "Verse",
+      "text": "Witaj, Dzieciąteczko w żłobie, wyznajemy Boga w Tobie\nCoś się narodził tej nocy, byś nas wyrwał z czarta mocy"
+    },
+    {
+      "type": "Verse",
+      "text": "Witaj Jezu nam zjawiony, witaj, dwakroć narodzony\nRaz z Ojca przed wieków wiekiem, a teraz z Matki człowiekiem"
+    }
+  ]
+}
